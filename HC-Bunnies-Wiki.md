@@ -6,6 +6,7 @@ The purpose of this wiki is to highlight the team's workflow guidelines.
 - Once done, raise a PR to merge your changes to develop.
 - For the PR to be merged, it needs a peer review and all tests on the CI are passing.
 - The develop branch will be used as our staging environment.
+
 [How to deal with merge conflicts](https://www.git-tower.com/learn/git/ebook/en/command-line/advanced-topics/merge-conflicts)
 
 #### Branch naming conventions
