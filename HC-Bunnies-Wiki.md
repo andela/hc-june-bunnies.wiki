@@ -31,7 +31,7 @@ The purpose of this wiki is to highlight the team's workflow guidelines.
 #### Screenshots
 - This is if the task affects a visible part of the UI. It'll be nice to have a before and after screenshot here.
 
-[Link to Pivital card]
+[Link to Pivotal card]
 ```
 
 ### Useful reads
